@@ -1,0 +1,36 @@
+name: Feature
+description: Something new the agent should do, or a change to what it does.
+title: "feat: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: User story
+      description: Who (the agent, the operator), what they want, and why.
+      placeholder: "As the operator, I want … so that …"
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      description: One checkable line each, AC-1, AC-2 … Plain "it does X when Y" is fine; EARS is optional.
+      placeholder: |
+        - AC-1: The agent … when …
+        - AC-2: If …, it …
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Test cases
+      description: One per line, TC-1, TC-2 …, each naming the AC it checks and the expected result. Must run on a CPU in seconds (GridWorld, small configs).
+      placeholder: |
+        - TC-1 (AC-1): … → …
+    validations:
+      required: true
+  - type: textarea
+    id: out
+    attributes:
+      label: Not in scope
