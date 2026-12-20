@@ -1,0 +1,40 @@
+name: Bug
+description: The agent or the code did something wrong or nothing at all.
+title: "fix: "
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Paste the error or log line; no keys or tokens.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where
+      description: CPU / Colab, Python version, commit.
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Test cases
+      description: TC-1 is the regression test that fails until the fix lands.
+      placeholder: |
+        - TC-1: … → …
+    validations:
+      required: true
